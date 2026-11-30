@@ -1,0 +1,874 @@
+{
+  "id": "minimals.cc#chat",
+  "siteName": "Minimal UI — Chat (captura dedicada)",
+  "baseUrl": "https://minimals.cc",
+  "outDir": "capture-output/chat",
+  "assetsDir": "source-assets",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "waitMs": 2500,
+  "screenshot": {
+    "type": "jpeg",
+    "quality": 85,
+    "fullPage": []
+  },
+  "auth": {
+    "type": "prefilled-form",
+    "url": "/auth/amplify/sign-in?returnTo=%2Fdashboard",
+    "waitFilled": "input[name=email], input[name=password]",
+    "submit": "button[type=submit]",
+    "successUrl": "/dashboard"
+  },
+  "themes": [
+    {
+      "name": "light",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "mode": "light"
+          }
+        },
+        "theme-mode": "light"
+      }
+    },
+    {
+      "name": "dark",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "mode": "dark"
+          }
+        },
+        "theme-mode": "dark"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "name": "chat",
+      "path": "/dashboard/chat?id=e99f09a7-dd88-49d5-b1c8-1daf80c2d7b2",
+      "pick": {
+        "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+        "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+        "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+        "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+        "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+        "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+        "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+        "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+        "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+        "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+        "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+        "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+        "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+        "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+        "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+        "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+        "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+        "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+        "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+        "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+        "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+        "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+        "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+        "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+        "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+        "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+        "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+      },
+      "states": [
+        {
+          "name": "top-of-thread",
+          "description": "Início da conversa (scroll no topo)",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');const s=[...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0];if(s)s.scrollTop=0;"
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "details-closed",
+          "description": "Painel de detalhes fechado (botão de sidebar no header). No desktop ≥1200px ele abre por padrão.",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');([...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55}))[2]?.click();"
+            },
+            {
+              "wait": 900
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "details-sections-collapsed",
+          "description": "Seções \"Information\" e \"Attachments\" do painel de detalhes recolhidas",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');[...C.querySelectorAll('*')].filter(e=>e.children.length<=2&&/^(Information)/i.test(e.textContent.trim())&&e.getBoundingClientRect().x>innerWidth*0.6)[0]?.click();"
+            },
+            {
+              "wait": 500
+            },
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');[...C.querySelectorAll('*')].filter(e=>e.children.length<=2&&/^Attachments/i.test(e.textContent.trim())&&e.getBoundingClientRect().x>innerWidth*0.6)[0]?.click();"
+            },
+            {
+              "wait": 700
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "hover-sent-message",
+          "description": "Hover numa mensagem enviada (ações aparecem)",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');const s=[...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0];if(s)s.scrollTop=s.scrollHeight;"
+            },
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');b[b.length-1]?.setAttribute('data-cap','sent');"
+            },
+            {
+              "hover": "[data-cap=\"sent\"]"
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "hover-received-message",
+          "description": "Hover numa mensagem recebida",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const sent=getComputedStyle(b[b.length-1]).backgroundColor;const r=b.find(e=>getComputedStyle(e).backgroundColor!==sent);if(r)r.setAttribute('data-cap','recv');"
+            },
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');document.querySelector('[data-cap=recv]')?.scrollIntoView({block:'center'})"
+            },
+            {
+              "hover": "[data-cap=\"recv\"]"
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "hover-contact",
+          "description": "Hover num item da lista de contatos",
+          "actions": [
+            {
+              "hover": ".minimal__layout__main__content .MuiListItemButton-root >> nth=2"
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "composer-typing",
+          "description": "Composer com texto e foco",
+          "actions": [
+            {
+              "fill": "input[name=\"chat-message\"]",
+              "text": "Olá! Esta é uma mensagem de teste para ver o composer."
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "search-contacts",
+          "description": "Busca de contatos com resultado",
+          "actions": [
+            {
+              "click": "input[placeholder=\"Search contacts...\"]"
+            },
+            {
+              "fill": "input[placeholder=\"Search contacts...\"]",
+              "text": "a",
+              "wait": 1200
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "contacts-collapsed",
+          "description": "Coluna de contatos recolhida (só avatares)",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');([...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x<innerWidth*0.45}))[0]?.click();"
+            },
+            {
+              "wait": 900
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "group-conversation",
+          "description": "Conversa em grupo (avatares empilhados no header)",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');[...C.querySelectorAll('.MuiListItemButton-root')].find(b=>b.textContent.includes(','))?.click();"
+            },
+            {
+              "wait": 1500
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "new-conversation",
+          "path": "/dashboard/chat",
+          "description": "Nova conversa (campo de destinatários)",
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "new-conversation-recipients",
+          "path": "/dashboard/chat",
+          "description": "Seletor de destinatários aberto",
+          "actions": [
+            {
+              "click": "input[placeholder=\"+ Recipients\"]"
+            },
+            {
+              "fill": "input[placeholder=\"+ Recipients\"]",
+              "text": "a",
+              "wait": 1200
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "tablet",
+          "viewport": {
+            "width": 834,
+            "height": 1112
+          },
+          "description": "Tablet 834×1112",
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "tablet-details-toggled",
+          "viewport": {
+            "width": 834,
+            "height": 1112
+          },
+          "description": "Tablet com o painel de detalhes alternado (botão do header)",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');([...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55}))[2]?.click();"
+            },
+            {
+              "wait": 900
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "tablet-contacts-drawer",
+          "viewport": {
+            "width": 834,
+            "height": 1112
+          },
+          "description": "Tablet: lista de contatos em drawer (aba verde)",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');[...C.querySelectorAll('button')].find(b=>getComputedStyle(b).backgroundColor===getComputedStyle(document.documentElement).getPropertyValue('--palette-primary-main').trim()||getComputedStyle(b).backgroundColor==='rgb(0, 167, 111)')?.click();"
+            },
+            {
+              "wait": 900
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "mobile",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "description": "Mobile 390×844 (conversa)",
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "mobile-contacts-drawer",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "description": "Mobile: lista de contatos em drawer de vidro (aba verde na borda esquerda)",
+          "actions": [
+            {
+              "eval": "const C=document.querySelector('.minimal__layout__main__content');[...C.querySelectorAll('button')].find(b=>getComputedStyle(b).backgroundColor===getComputedStyle(document.documentElement).getPropertyValue('--palette-primary-main').trim()||getComputedStyle(b).backgroundColor==='rgb(0, 167, 111)')?.click();"
+            },
+            {
+              "wait": 900
+            }
+          ],
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        },
+        {
+          "name": "wide-1920",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "description": "Desktop largo 1920×1080",
+          "pick": {
+            "chat-card": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].find(d=>getComputedStyle(d).boxShadow!=='none'&&d.getBoundingClientRect().height>400)})()",
+            "page-title": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('h4')})()",
+            "contacts-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[placeholder=\"Search contacts...\"]'),e=>e.getBoundingClientRect().height>450)})()",
+            "contacts-search": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[placeholder=\"Search contacts...\"]')?.closest('.MuiInputBase-root')})()",
+            "contact-item": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root')})()",
+            "contact-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-primary, .MuiListItemButton-root h6, .MuiListItemButton-root .MuiTypography-subtitle2')})()",
+            "contact-preview": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiListItemText-secondary, .MuiListItemButton-root .MuiTypography-body2')})()",
+            "contact-time": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiListItemButton-root .MuiTypography-caption')})()",
+            "unread-dot": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.MuiListItemButton-root span, .MuiListItemButton-root div')].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&r.width<=10&&Math.abs(r.width-r.height)<1})})()",
+            "status-badge": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiBadge-badge')})()",
+            "avatar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiAvatar-root')})()",
+            "conversation-header": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement})()",
+            "header-name": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const h=[...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})[0]?.parentElement?.parentElement;return h&&h.querySelectorAll('h6,.MuiTypography-subtitle2,.MuiListItemText-primary,p,span')})()",
+            "header-icon-button": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('button.MuiIconButton-root')].filter(b=>{const r=b.getBoundingClientRect();return r.y<260&&r.x>innerWidth*0.55})})()",
+            "messages-scroller": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content-wrapper')].sort((a,b)=>b.scrollHeight-a.scrollHeight)[0]})()",
+            "bubble": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};const b=[...C.querySelectorAll('.simplebar-content div')].filter(d=>!d.children.length&&d.textContent.trim().length>15&&getComputedStyle(d).backgroundColor!=='rgba(0, 0, 0, 0)');const seen=new Set();return b.filter(e=>{const k=getComputedStyle(e).backgroundColor;if(seen.has(k))return false;seen.add(k);return true})})()",
+            "bubble-meta": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content .MuiTypography-caption, .simplebar-content span')].filter(e=>/ago|minute|second|hour|day/.test(e.textContent)&&!e.children.length).slice(0,3)})()",
+            "image-message": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('.simplebar-content img')].filter(i=>i.getBoundingClientRect().width>100)})()",
+            "message-actions": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.message-actions')})()",
+            "composer": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')})()",
+            "composer-bar": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return up(C.querySelector('input[name=\"chat-message\"]'),e=>e.getBoundingClientRect().width>500&&getComputedStyle(e).borderTopWidth!=='0px')||C.querySelector('input[name=\"chat-message\"]')?.closest('.MuiInputBase-root')?.parentElement})()",
+            "details-panel": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('div')].filter(d=>{const r=d.getBoundingClientRect();return r.x>innerWidth*0.6&&r.height>400&&r.width>200&&r.width<400})[0]})()",
+            "collapse-panels": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('.MuiCollapse-root, .MuiAccordionSummary-root')})()",
+            "file-thumbnail": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return C.querySelectorAll('[class*=\"minimal__file__thumbnail\"]')})()",
+            "popover": "document.querySelectorAll('.MuiPopover-paper, .MuiMenu-paper, .MuiAutocomplete-paper')",
+            "menu-item": "document.querySelectorAll('.MuiMenuItem-root, .MuiAutocomplete-option')",
+            "divider": "(()=>{const C=document.querySelector('.minimal__layout__main__content');const up=(e,f)=>{while(e&&!f(e))e=e.parentElement;return e};return [...C.querySelectorAll('*')].filter(e=>{const c=getComputedStyle(e);return c.borderRightWidth==='1px'||c.borderTopWidth==='1px'||c.borderBottomWidth==='1px'}).slice(0,6)})()"
+          }
+        }
+      ]
+    }
+  ],
+  "classPrefixes": [
+    "Mui",
+    "minimal__",
+    "iconify",
+    "apexcharts-"
+  ],
+  "probes": {
+    "extra": [
+      ".minimal__layout__header",
+      ".minimal__layout__nav__root",
+      ".minimal__layout__main",
+      ".minimal__nav__subheader",
+      ".minimal__nav__item__root",
+      ".minimal__nav__item__icon",
+      ".minimal__nav__item__title",
+      ".minimal__nav__item__caption",
+      ".minimal__label__root",
+      ".minimal__chart__legends__item__dot",
+      ".minimal__chart__legends__item__label",
+      ".minimal__carousel__dot__item",
+      ".minimal__image__overlay",
+      ".minimal__border__animation__moving__shape",
+      ".apexcharts-text",
+      ".apexcharts-gridline",
+      ".apexcharts-tooltip",
+      ".apexcharts-xaxis-label",
+      ".apexcharts-legend-text",
+      ".MuiDataGrid-root",
+      ".MuiDataGrid-columnHeader",
+      ".MuiDataGrid-cell",
+      ".fc-toolbar-title",
+      ".fc-event",
+      ".simplebar-scrollbar",
+      ".message-actions",
+      ".message-actions button",
+      ".MuiListItemText-primary",
+      ".MuiListItemText-secondary",
+      ".MuiAutocomplete-root",
+      ".MuiAutocomplete-paper",
+      ".MuiAutocomplete-option",
+      ".MuiAutocomplete-tag",
+      "[class*=\"minimal__file__thumbnail\"]",
+      ".MuiCollapse-root",
+      ".MuiAvatarGroup-root"
+    ]
+  },
+  "iconPrefixes": [],
+  "iconMaxSize": 40,
+  "variants": []
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "name": "primary-default",
+    "description": "Preset de cor primária \"default\"",
+    "vars": {
+      "--palette-primary-lighter": "#C8FAD6",
+      "--palette-primary-light": "#5BE49B",
+      "--palette-primary-main": "#00A76F",
+      "--palette-primary-dark": "#007867",
+      "--palette-primary-darker": "#004B50",
+      "--palette-primary-contrastText": "#FFFFFF"
+    }
+  },
+  {
+    "name": "primary-preset1",
+    "description": "Preset de cor primária \"preset1\"",
+    "vars": {
+      "--palette-primary-lighter": "#CCF4FE",
+      "--palette-primary-light": "#68CDF9",
+      "--palette-primary-main": "#078DEE",
+      "--palette-primary-dark": "#0351AB",
+      "--palette-primary-darker": "#012972",
+      "--palette-primary-contrastText": "#FFFFFF"
+    }
+  },
+  {
+    "name": "primary-preset2",
+    "description": "Preset de cor primária \"preset2\"",
+    "vars": {
+      "--palette-primary-lighter": "#EBD6FD",
+      "--palette-primary-light": "#B985F4",
+      "--palette-primary-main": "#7635dc",
+      "--palette-primary-dark": "#431A9E",
+      "--palette-primary-darker": "#200A69",
+      "--palette-primary-contrastText": "#FFFFFF"
+    }
+  },
+  {
+    "name": "primary-preset3",
+    "description": "Preset de cor primária \"preset3\"",
+    "vars": {
+      "--palette-primary-lighter": "#CDE9FD",
+      "--palette-primary-light": "#6BB1F8",
+      "--palette-primary-main": "#0C68E9",
+      "--palette-primary-dark": "#063BA7",
+      "--palette-primary-darker": "#021D6F",
+      "--palette-primary-contrastText": "#FFFFFF"
+    }
+  },
+  {
+    "name": "primary-preset4",
+    "description": "Preset de cor primária \"preset4\"",
+    "vars": {
+      "--palette-primary-lighter": "#FEF4D4",
+      "--palette-primary-light": "#FED680",
+      "--palette-primary-main": "#fda92d",
+      "--palette-primary-dark": "#B66816",
+      "--palette-primary-darker": "#793908",
+      "--palette-primary-contrastText": "#1C252E"
+    }
+  },
+  {
+    "name": "primary-preset5",
+    "description": "Preset de cor primária \"preset5\"",
+    "vars": {
+      "--palette-primary-lighter": "#FFE3D5",
+      "--palette-primary-light": "#FFC1AC",
+      "--palette-primary-main": "#FF3030",
+      "--palette-primary-dark": "#B71833",
+      "--palette-primary-darker": "#7A0930",
+      "--palette-primary-contrastText": "#FFFFFF"
+    }
+  },
+  {
+    "name": "contrast-high",
+    "description": "Contraste alto (background default = paper/grey)",
+    "vars": {
+      "--palette-background-default": "#F4F6F8",
+      "--palette-background-paper": "#FFFFFF",
+      "--palette-background-neutral": "#F4F6F8",
+      "--palette-text-primary": "#1C252E",
+      "--palette-text-secondary": "#637381"
+    }
+  },
+  {
+    "name": "nav-apparent",
+    "description": "Sidebar \"apparent\" (cor sólida escura)",
+    "vars": {
+      "--palette-background-default": "#FFFFFF",
+      "--palette-background-paper": "#FFFFFF",
+      "--palette-background-neutral": "#F4F6F8",
+      "--palette-text-primary": "#1C252E",
+      "--palette-text-secondary": "#637381"
+    }
+  },
+  {
+    "name": "nav-apparent-dark",
+    "description": "Sidebar apparent no dark",
+    "vars": {
+      "--palette-background-default": "#141A21",
+      "--palette-background-paper": "#1C252E",
+      "--palette-background-neutral": "#28323D",
+      "--palette-text-primary": "#FFFFFF",
+      "--palette-text-secondary": "#919EAB"
+    }
+  },
+  {
+    "name": "nav-horizontal",
+    "description": "Layout com navegação horizontal",
+    "vars": {}
+  },
+  {
+    "name": "nav-mini",
+    "description": "Sidebar mini (só ícones)",
+    "vars": {}
+  },
+  {
+    "name": "layout-wide",
+    "description": "compactLayout=false (container largo)",
+    "vars": {}
+  },
+  {
+    "name": "font-inter",
+    "description": "Fonte Inter",
+    "vars": {}
+  },
+  {
+    "name": "rtl",
+    "description": "Direção RTL",
+    "vars": {}
+  },
+  {
+    "name": "drawer-settings",
+    "description": "Drawer de configurações aberto",
+    "vars": {}
+  },
+  {
+    "name": "drawer-notifications",
+    "description": "Drawer de notificações aberto",
+    "vars": {}
+  },
+  {
+    "name": "popover-account",
+    "description": "Drawer/popover da conta",
+    "vars": {}
+  },
+  {
+    "name": "drawer-settings-dark",
+    "description": "Drawer de configurações (dark)",
+    "vars": {}
+  }
+]

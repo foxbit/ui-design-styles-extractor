@@ -1,0 +1,92 @@
+{
+  "id": "minimals.cc",
+  "siteName": "Minimal UI — Client and Admin Dashboard",
+  "product": { "name": "Minimal Dashboard", "store": "https://mui.com/store/previews/minimal-dashboard/", "license": "commercial", "version": "7.7.0" },
+  "sourceUrl": "https://minimals.cc/dashboard",
+  "capturedAt": "2026-11-30T13:00:00-03:00",
+  "auth": { "type": "prefilled-form", "url": "/auth/amplify/sign-in" },
+  "tools": ["tools/deep-capture/capture.mjs", "tools/deep-capture/summarize.mjs", "tools/deep-capture/dedupe-svg.mjs", "tools/deep-capture/build-css.mjs"],
+  "dembrandt": { "ran": false, "reason": "app behind login; deep-capture covers tokens, computed styles and screenshots" },
+  "stack": ["react", "vite", "mui-v7-css-variables", "emotion", "apexcharts", "iconify", "simplebar", "fullcalendar", "sonner"],
+  "aesthetic": {
+    "summary": "Clean Admin — cool grey-blue neutrals, single green brand color, soft 2-layer card shadows, glass popovers",
+    "colorScheme": "light",
+    "supportsDark": true,
+    "themeSwitch": "data-color-scheme on <html>; localStorage 'theme-mode' + 'app-settings'.mode",
+    "tags": ["dashboard", "admin", "material-ui", "light-mode", "dark-mode", "glassmorphism", "soft-shadows", "single-accent", "app-shell", "chat"]
+  },
+  "typography": {
+    "sans": "Public Sans Variable",
+    "display": "Barlow",
+    "license": "SIL Open Font License 1.1",
+    "alternatives": ["Inter Variable", "DM Sans Variable", "Nunito Sans Variable"],
+    "scale": {
+      "h1": "800 2.5rem/1.25 Barlow (sm 52 · md 58 · lg 64px)",
+      "h2": "800 2rem/1.333 Barlow (sm 40 · md 44 · lg 48px)",
+      "h3": "700 1.5rem/1.5 Barlow (sm 26 · md 30 · lg 32px)",
+      "h4": "700 1.25rem/1.5 (md 24px)",
+      "h5": "700 1.125rem/1.5 (sm 19px)",
+      "h6": "600 1.0625rem/1.556 (sm 18px)",
+      "subtitle1": "600 1rem/1.5",
+      "subtitle2": "600 0.875rem/1.571",
+      "body1": "400 1rem/1.5",
+      "body2": "400 0.875rem/1.571",
+      "caption": "400 0.75rem/1.5",
+      "overline": "700 0.75rem/1.5 uppercase",
+      "button": "700 0.875rem/1.714"
+    }
+  },
+  "palette": {
+    "primary": { "lighter": "#C8FAD6", "light": "#5BE49B", "main": "#00A76F", "dark": "#007867", "darker": "#004B50", "contrastText": "#FFFFFF" },
+    "secondary": { "lighter": "#EFD6FF", "light": "#C684FF", "main": "#8E33FF", "dark": "#5119B7", "darker": "#27097A" },
+    "info": { "lighter": "#CAFDF5", "light": "#61F3F3", "main": "#00B8D9", "dark": "#006C9C", "darker": "#003768" },
+    "success": { "lighter": "#D3FCD2", "light": "#77ED8B", "main": "#22C55E", "dark": "#118D57", "darker": "#065E49" },
+    "warning": { "lighter": "#FFF5CC", "light": "#FFD666", "main": "#FFAB00", "dark": "#B76E00", "darker": "#7A4100", "contrastText": "#1C252E" },
+    "error": { "lighter": "#FFE9D5", "light": "#FFAC82", "main": "#FF5630", "dark": "#B71D18", "darker": "#7A0916" },
+    "grey": { "50": "#FCFDFD", "100": "#F9FAFB", "200": "#F4F6F8", "300": "#DFE3E8", "400": "#C4CDD5", "500": "#919EAB", "600": "#637381", "700": "#454F5B", "800": "#1C252E", "900": "#141A21" },
+    "light": { "backgroundDefault": "#FFFFFF", "paper": "#FFFFFF", "neutral": "#F4F6F8", "textPrimary": "#1C252E", "textSecondary": "#637381", "textDisabled": "#919EAB", "divider": "rgba(145 158 171 / 20%)" },
+    "dark": { "backgroundDefault": "#141A21", "paper": "#1C252E", "neutral": "#28323D", "textPrimary": "#FFFFFF", "textSecondary": "#919EAB", "textDisabled": "#637381", "divider": "rgba(145 158 171 / 20%)" },
+    "presets": { "default": "#00A76F", "preset1": "#078DEE", "preset2": "#7635DC", "preset3": "#0C68E9", "preset4": "#FDA92D", "preset5": "#FF3030" }
+  },
+  "shape": { "spacing": "8px", "radius": "8px", "card": "16px", "popover": "10px", "label": "6px", "chatImage": "12px" },
+  "shadows": {
+    "card": "0 0 2px 0 rgba(145 158 171 / 20%), 0 12px 24px -4px rgba(145 158 171 / 12%)",
+    "dropdown": "0 0 2px 0 rgba(145 158 171 / 24%), -20px 20px 40px -4px rgba(145 158 171 / 24%)",
+    "dialog": "-40px 40px 80px -8px rgba(0 0 0 / 24%)",
+    "primary": "0 8px 16px 0 rgba(0 167 111 / 24%)",
+    "darkModeBase": "rgba(0 0 0 / x) instead of grey 500"
+  },
+  "layout": { "navVertical": "300px", "navMini": "88px", "navMobile": "288px", "headerDesktop": "72px", "headerMobile": "64px", "headerBlur": "8px", "contentMaxWidth": "1200px", "contentPaddingX": "40px", "navItem": "44px", "navSubItem": "36px" },
+  "screens": {
+    "routes": 70,
+    "themes": ["light", "dark"],
+    "fullPage": ["light"],
+    "variants": 18,
+    "dedicated": { "chat": { "views": 19, "breakpoints": ["1440x900", "834x1112", "390x844", "1920x1080"] } },
+    "index": ["capture-output/screenshots/SCREENS.md", "capture-output/chat/screenshots/SCREENS.md"]
+  },
+  "effects": [
+    "glass paper: paper/90% + two radial-gradient SVGs (cyan top-right, red bottom-left, 10%) + blur(20px)",
+    "sidebar icons as mask-image with currentColor",
+    "sticky header with backdrop blur(8px)",
+    "animated moving border (minimal__border__animation)",
+    "message actions fade-in on hover (opacity .2s)"
+  ],
+  "notFound": ["custom canvas/webgl effects", "svg smil", "pointer-driven css variables", "houdini @property"],
+  "assets": {
+    "fonts": 6,
+    "iconNames": 221,
+    "iconSets": { "solar": "CC BY 4.0", "eva": "MIT", "mingcute": "Apache-2.0", "carbon": "Apache-2.0", "ic": "Apache-2.0" },
+    "proprietaryNotVersioned": ["svg/illustrations", "svg/icons/custom", "svg/icons/inline", "svg/icons/socials", "svg/icons/payments", "svg/files/pub-*", "svg/files/logo"]
+  },
+  "files": {
+    "metadata": "METADATA.md",
+    "guide": "GUIA-REPRODUCAO-DESIGN.md",
+    "portableCss": "portable-kit/minimals-complete.css",
+    "tokensCss": "portable-kit/minimals-tokens.css",
+    "recipesCss": "portable-kit/minimals-recipes.css",
+    "chatExample": "portable-kit/examples/chat.html",
+    "summaries": ["capture-output/TOKENS.md", "capture-output/COMPONENTS.md", "capture-output/ASSETS.md", "capture-output/chat/PICKS.md", "capture-output/chat/COMPONENTS.md"],
+    "captureConfigs": ["capture.config.json", "capture.chat.config.json"]
+  }
+}

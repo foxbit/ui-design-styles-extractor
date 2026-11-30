@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="apexcharts-svg" xmlns:data="ApexChartsNS" transform="translate(0, 0)" width="240" height="240" role="application" aria-label="donut chart with 4 data series: Mac, Window, iOS, Android" tabindex="0"><foreignObject x="0" y="0" width="240" height="241"><style type="text/css">.apexcharts-flip-y {
+  transform: scaleY(-1) translateY(-100%);
+  transform-origin: top;
+  transform-box: fill-box;
+}
+.apexcharts-flip-x {
+  transform: scaleX(-1);
+  transform-origin: center;
+  transform-box: fill-box;
+}
+.apexcharts-legend {
+  display: flex;
+  overflow: auto;
+  padding: 0 10px;
+}
+.apexcharts-legend.apexcharts-legend-group-horizontal {
+  flex-direction: column;
+}
+.apexcharts-legend-group {
+  display: flex;
+}
+.apexcharts-legend-group-vertical {
+  flex-direction: column-reverse;
+}
+.apexcharts-legend.apx-legend-position-bottom, .apexcharts-legend.apx-legend-position-top {
+  flex-wrap: wrap
+}
+.apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+  flex-direction: column;
+  bottom: 0;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-left, .apexcharts-legend.apx-legend-position-top.apexcharts-align-left, .apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-center, .apexcharts-legend.apx-legend-position-top.apexcharts-align-center {
+  justify-content: center;
+  align-items: center;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-right, .apexcharts-legend.apx-legend-position-top.apexcharts-align-right {
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.apexcharts-legend-series {
+  cursor: pointer;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+}
+.apexcharts-legend-text {
+  position: relative;
+  font-size: 14px;
+}
+.apexcharts-legend-text *, .apexcharts-legend-marker * {
+  pointer-events: none;
+}
+.apexcharts-legend-marker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-right: 1px;
+}
+
+.apexcharts-legend-series.apexcharts-no-click {
+  cursor: auto;
+}
+.apexcharts-legend .apexcharts-hidden-zero-series, .apexcharts-legend .apexcharts-hidden-null-series {
+  display: none !important;
+}
+.apexcharts-inactive-legend {
+  opacity: 0.45;
+} </style></foreignObject><title>donut chart with 4 data series: Mac, Window, iOS, Android</title><g class="apexcharts-inner apexcharts-graphical" transform="translate(0, 0)"><defs><clipPath id="gridRectMaskq4resxw3i"><rect x="-2" y="-2" width="244" height="244" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectBarMaskq4resxw3i"><rect x="-2" y="-2" width="244" height="244" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectMarkerMaskq4resxw3i"><rect x="-2" y="0" width="244" height="240" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="forecastMaskq4resxw3i"></clipPath><clipPath id="nonForecastMaskq4resxw3i"></clipPath></defs><g class="apexcharts-pie"><g transform="translate(2.4000000000000057, 2.4000000000000057) scale(0.98)"><circle r="84.29268292682927" cx="120" cy="120" fill="transparent"></circle><g class="apexcharts-slices"><g class="apexcharts-series apexcharts-pie-series" seriesName="Mac" rel="1" data:realIndex="0"><path fill="rgba(200,250,214,1)" fill-opacity="1" stroke="#fff" stroke-opacity="1" stroke-linecap="round" stroke-width="0" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-donut-slice-0" index="0" j="0" data:angle="23.415442641238812" data:startAngle="0" data:strokeWidth="0" data:value="12244" data:cx="140.4305046037769" data:cy="21.4117337785939" data:pathOrig="M 120.00000000000001 2.9268292682926784 A 117.07317073170732 117.07317073170732 0 0 1 166.52432007363646 12.568091579543648 L 153.49751045301824 42.64902593727143 A 84.29268292682927 84.29268292682927 0 0 0 120 35.70731707317073 L 120.00000000000001 2.9268292682926784 z " d="M 120.00000000000001 2.9268292682926784 A 117.07317073170732 117.07317073170732 0 0 1 166.52432007363646 12.568091579543648 L 153.49751045301824 42.64902593727143 A 84.29268292682927 84.29268292682927 0 0 0 120 35.70731707317073 L 120.00000000000001 2.9268292682926784 z "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="Window" rel="2" data:realIndex="1"><path fill="rgba(91,228,155,1)" fill-opacity="1" stroke="#fff" stroke-opacity="1" stroke-linecap="round" stroke-width="0" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-donut-slice-1" index="0" j="1" data:angle="102.01705224574359" data:startAngle="23.415442641238812" data:strokeWidth="0" data:value="53345" data:cx="216.98534440637513" data:cy="92.96493526390972" data:pathOrig="M 166.52432007363646 12.568091579543648 A 117.07317073170732 117.07317073170732 0 0 1 215.3911176029724 187.8723948865176 L 188.68160467414015 168.86812431829267 A 84.29268292682927 84.29268292682927 0 0 0 153.49751045301824 42.64902593727143 L 166.52432007363646 12.568091579543648 z " d="M 166.52432007363646 12.568091579543648 A 117.07317073170732 117.07317073170732 0 0 1 215.3911176029724 187.8723948865176 L 188.68160467414015 168.86812431829267 A 84.29268292682927 84.29268292682927 0 0 0 153.49751045301824 42.64902593727143 L 166.52432007363646 12.568091579543648 z "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="iOS" rel="3" data:realIndex="2"><path fill="rgba(0,120,103,1)" fill-opacity="1" stroke="#fff" stroke-opacity="1" stroke-linecap="round" stroke-width="0" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-donut-slice-2" index="0" j="2" data:angle="84.74424287497675" data:startAngle="125.4324948869824" data:strokeWidth="0" data:value="44313" data:cx="141.26887012301873" data:cy="218.41080691975833" data:pathOrig="M 215.3911176029724 187.8723948865176 A 117.07317073170732 117.07317073170732 0 0 1 61.15094548382415 221.20729266079422 L 77.62868074835339 192.86925071577184 A 84.29268292682927 84.29268292682927 0 0 0 188.68160467414015 168.86812431829267 L 215.3911176029724 187.8723948865176 z " d="M 215.3911176029724 187.8723948865176 A 117.07317073170732 117.07317073170732 0 0 1 61.15094548382415 221.20729266079422 L 77.62868074835339 192.86925071577184 A 84.29268292682927 84.29268292682927 0 0 0 188.68160467414015 168.86812431829267 L 215.3911176029724 187.8723948865176 z "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="Android" rel="4" data:realIndex="3"><path fill="rgba(0,75,80,1)" fill-opacity="1" stroke="#fff" stroke-opacity="1" stroke-linecap="round" stroke-width="0" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-donut-slice-3" index="0" j="3" data:angle="149.82326223804085" data:startAngle="210.17673776195915" data:strokeWidth="0" data:value="78343" data:cx="22.78806736144692" data:cy="93.79137722837746" data:pathOrig="M 61.15094548382415 221.20729266079422 A 117.07317073170732 117.07317073170732 0 0 1 119.97956687715354 2.926831051419029 L 119.98528815155055 35.707318357021705 A 84.29268292682927 84.29268292682927 0 0 0 77.62868074835339 192.86925071577184 L 61.15094548382415 221.20729266079422 z " d="M 61.15094548382415 221.20729266079422 A 117.07317073170732 117.07317073170732 0 0 1 119.97956687715354 2.926831051419029 L 119.98528815155055 35.707318357021705 A 84.29268292682927 84.29268292682927 0 0 0 77.62868074835339 192.86925071577184 L 61.15094548382415 221.20729266079422 z "></path></g></g></g><g class="apexcharts-datalabels-group" transform="translate(2.4000000000000057, 2.4000000000000057) scale(0.98)"><text x="120" y="110" text-anchor="middle" dominant-baseline="auto" font-size="0.875rem" font-family="&quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="600" fill="var(--palette-text-secondary)" class="apexcharts-text apexcharts-datalabel-label" style="font-family: &quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;">Total</text><text x="120" y="144" text-anchor="middle" dominant-baseline="auto" font-size="1.25rem" font-family="&quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="700" fill="var(--palette-text-primary)" class="apexcharts-text apexcharts-datalabel-value" style="font-family: &quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;">188,245</text></g></g><line x1="0" y1="0" x2="240" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="1" stroke-linecap="butt" class="apexcharts-ycrosshairs"></line><line x1="0" y1="0" x2="240" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="0" stroke-linecap="butt" class="apexcharts-ycrosshairs-hidden"></line></g></svg>

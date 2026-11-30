@@ -1,0 +1,15 @@
+{
+  "name": "deep-capture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Captura de design systems (tokens, computed styles, regras CSS de estado, fontes, screenshots light/dark) de sites e apps autenticados.",
+  "type": "module",
+  "bin": { "deep-capture": "./capture.mjs" },
+  "scripts": {
+    "capture": "node capture.mjs",
+    "login": "node capture.mjs --login"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}

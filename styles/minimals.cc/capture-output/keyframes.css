@@ -1,0 +1,107 @@
+@keyframes maplibregl-spin { 
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(1turn); }
+}
+
+@keyframes maplibregl-user-location-dot-pulse { 
+  0% { opacity: 1; transform: scale(1); }
+  70% { opacity: 0; transform: scale(3); }
+  100% { opacity: 0; transform: scale(1); }
+}
+
+@keyframes yarl__delayed_fadein { 
+  0% { opacity: 0; }
+  80% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes yarl__stroke_opacity { 
+  0% { stroke-opacity: 1; }
+  100% { stroke-opacity: 0.125; }
+}
+
+@keyframes yarl__thumbnails_thumbnail_fadein { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes yarl__thumbnails_thumbnail_fadeout { 
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes swipe-out-left { 
+  0% { transform: var(--y) translateX(var(--swipe-amount-x)); opacity: 1; }
+  100% { transform: var(--y) translateX(calc(var(--swipe-amount-x) - 100%)); opacity: 0; }
+}
+
+@keyframes swipe-out-right { 
+  0% { transform: var(--y) translateX(var(--swipe-amount-x)); opacity: 1; }
+  100% { transform: var(--y) translateX(calc(var(--swipe-amount-x) + 100%)); opacity: 0; }
+}
+
+@keyframes swipe-out-up { 
+  0% { transform: var(--y) translateY(var(--swipe-amount-y)); opacity: 1; }
+  100% { transform: var(--y) translateY(calc(var(--swipe-amount-y) - 100%)); opacity: 0; }
+}
+
+@keyframes swipe-out-down { 
+  0% { transform: var(--y) translateY(var(--swipe-amount-y)); opacity: 1; }
+  100% { transform: var(--y) translateY(calc(var(--swipe-amount-y) + 100%)); opacity: 0; }
+}
+
+@keyframes sonner-fade-in { 
+  0% { opacity: 0; transform: scale(0.8); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes sonner-fade-out { 
+  0% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+
+@keyframes sonner-spin { 
+  0% { opacity: 1; }
+  100% { opacity: 0.15; }
+}
+
+@-webkit-keyframes rotate { 
+  100% { transform: rotate(1turn); }
+}
+
+@keyframes rotate { 
+  100% { transform: rotate(1turn); }
+}
+
+@-webkit-keyframes animation-ozg7p2 { 
+  0% { left: -35%; right: 100%; }
+  60% { left: 100%; right: -90%; }
+  100% { left: 100%; right: -90%; }
+}
+
+@keyframes animation-ozg7p2 { 
+  0% { left: -35%; right: 100%; }
+  60% { left: 100%; right: -90%; }
+  100% { left: 100%; right: -90%; }
+}
+
+@-webkit-keyframes animation-19gglwu { 
+  0% { left: -200%; right: 100%; }
+  60% { left: 107%; right: -8%; }
+  100% { left: 107%; right: -8%; }
+}
+
+@keyframes animation-19gglwu { 
+  0% { left: -200%; right: 100%; }
+  60% { left: 107%; right: -8%; }
+  100% { left: 107%; right: -8%; }
+}
+
+@keyframes opaque { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes resizeanim { 
+  0%, 100% { opacity: 0; }
+}

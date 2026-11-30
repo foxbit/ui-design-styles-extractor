@@ -1,0 +1,10 @@
+# Assets proprietários do template pago "Minimal" (MUI Store).
+# Ficam salvos localmente para referência, mas NÃO são versionados neste repositório público.
+# Ver a seção "Licenças" do METADATA.md.
+source-assets/svg/illustrations/
+source-assets/svg/icons/custom/
+source-assets/svg/icons/inline/
+source-assets/svg/icons/socials/
+source-assets/svg/files/pub-*/
+source-assets/svg/icons/payments/
+source-assets/svg/files/logo/
