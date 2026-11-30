@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="apexcharts-svg" xmlns:data="ApexChartsNS" transform="translate(0, 0)" width="80" height="80" role="application" aria-label="radialBar chart with 1 data series" tabindex="0"><foreignObject x="0" y="0" width="80" height="81"><style type="text/css">.apexcharts-flip-y {
+  transform: scaleY(-1) translateY(-100%);
+  transform-origin: top;
+  transform-box: fill-box;
+}
+.apexcharts-flip-x {
+  transform: scaleX(-1);
+  transform-origin: center;
+  transform-box: fill-box;
+}
+.apexcharts-legend {
+  display: flex;
+  overflow: auto;
+  padding: 0 10px;
+}
+.apexcharts-legend.apexcharts-legend-group-horizontal {
+  flex-direction: column;
+}
+.apexcharts-legend-group {
+  display: flex;
+}
+.apexcharts-legend-group-vertical {
+  flex-direction: column-reverse;
+}
+.apexcharts-legend.apx-legend-position-bottom, .apexcharts-legend.apx-legend-position-top {
+  flex-wrap: wrap
+}
+.apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+  flex-direction: column;
+  bottom: 0;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-left, .apexcharts-legend.apx-legend-position-top.apexcharts-align-left, .apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-center, .apexcharts-legend.apx-legend-position-top.apexcharts-align-center {
+  justify-content: center;
+  align-items: center;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-right, .apexcharts-legend.apx-legend-position-top.apexcharts-align-right {
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.apexcharts-legend-series {
+  cursor: pointer;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+}
+.apexcharts-legend-text {
+  position: relative;
+  font-size: 14px;
+}
+.apexcharts-legend-text *, .apexcharts-legend-marker * {
+  pointer-events: none;
+}
+.apexcharts-legend-marker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-right: 1px;
+}
+
+.apexcharts-legend-series.apexcharts-no-click {
+  cursor: auto;
+}
+.apexcharts-legend .apexcharts-hidden-zero-series, .apexcharts-legend .apexcharts-hidden-null-series {
+  display: none !important;
+}
+.apexcharts-inactive-legend {
+  opacity: 0.45;
+} </style></foreignObject><title>radialBar chart with 1 data series</title><g class="apexcharts-inner apexcharts-graphical" transform="translate(0, 0)"><defs><clipPath id="gridRectMaskxstgntqb"><rect x="-2" y="-2" width="84" height="84" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectBarMaskxstgntqb"><rect x="-2" y="-2" width="84" height="84" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectMarkerMaskxstgntqb"><rect x="-2" y="0" width="84" height="80" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="forecastMaskxstgntqb"></clipPath><clipPath id="nonForecastMaskxstgntqb"></clipPath><linearGradient id="SvgjsGradient5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5BE49B" stop-opacity="1"></stop><stop offset="1" stop-color="#00A76F" stop-opacity="1"></stop></linearGradient><linearGradient id="SvgjsGradient6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5BE49B" stop-opacity="1"></stop><stop offset="1" stop-color="#00A76F" stop-opacity="1"></stop></linearGradient></defs><g class="apexcharts-radialbar"><g><g class="apexcharts-tracks"><g class="apexcharts-radialbar-track apexcharts-track" rel="1"><path fill="none" fill-opacity="1" stroke="rgba(var(--palette-grey-500Channel) / 16%)" stroke-opacity="1" stroke-linecap="round" stroke-width="4" stroke-dasharray="0" class="apexcharts-radialbar-area" id="apexcharts-radialbarTrack-0" data:pathOrig="M 40 4.975609756097555 A 35.024390243902445 35.024390243902445 0 1 1 39.99388709074844 4.975610289549522 " d="M 40 4.975609756097555 A 35.024390243902445 35.024390243902445 0 1 1 39.99388709074844 4.975610289549522 "></path></g></g><g><g class="apexcharts-series apexcharts-radial-series" seriesName="series-1" rel="1" data:realIndex="0"><path fill="none" fill-opacity="1" stroke="url(#SvgjsGradient6)" stroke-opacity="1" stroke-linecap="round" stroke-width="8" stroke-dasharray="0" class="apexcharts-radialbar-area apexcharts-radialbar-slice-0" data:angle="173" data:value="48" data:cx="74.95906269594637" data:cy="37.861812127510866" index="0" j="0" data:pathOrig="M 40 4.975609756097555 A 35.024390243902445 35.024390243902445 0 0 1 44.268399442190045 74.76332375016923 " d="M 40 4.975609756097555 A 35.024390243902445 35.024390243902445 0 0 1 44.268399442190045 74.76332375016923 "></path></g><circle r="41.024390243902445" cx="40" cy="40" class="apexcharts-radialbar-hollow" fill="transparent"></circle><g class="apexcharts-datalabels-group" transform="translate(0.7999999999999972, 0.7999999999999972) scale(0.98)" style="opacity: 1;"><text x="40" y="46" text-anchor="middle" dominant-baseline="auto" font-size="0.875rem" font-family="&quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="700" fill="var(--palette-common-white)" class="apexcharts-text apexcharts-datalabel-value" style="font-family: &quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;">48%</text></g></g></g></g><line x1="0" y1="0" x2="80" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="1" stroke-linecap="butt" class="apexcharts-ycrosshairs"></line><line x1="0" y1="0" x2="80" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="0" stroke-linecap="butt" class="apexcharts-ycrosshairs-hidden"></line></g></svg>

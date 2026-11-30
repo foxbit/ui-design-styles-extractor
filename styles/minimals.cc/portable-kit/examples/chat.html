@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR" data-color-scheme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chat — exemplo com o portable-kit Minimal</title>
+  <script>if (location.hash === '#dark') document.documentElement.dataset.colorScheme = 'dark';</script>
+  <link rel="stylesheet" href="../minimals-complete.css" />
+  <!-- ícones pelos nomes Iconify capturados (capture-output/icon-names.json) -->
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <style>
+    iconify-icon { font-size: 20px; }
+    .avatar-fallback { width: 100%; height: 100%; border-radius: 50%; display: grid; place-items: center; font: 600 1rem/1 'Public Sans Variable', sans-serif; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="mnl-shell">
+    <aside class="mnl-sidebar">
+      <div class="mnl-sidebar__logo"><iconify-icon icon="solar:widget-5-bold-duotone" style="font-size:32px;color:var(--palette-primary-main)"></iconify-icon></div>
+      <nav class="mnl-sidebar__nav">
+        <div class="mnl-nav-subheader">Overview</div>
+        <a class="mnl-nav-item" href="#"><iconify-icon class="mnl-nav-icon-i" icon="solar:home-angle-bold-duotone" style="font-size:24px;margin-right:12px"></iconify-icon>App</a>
+        <a class="mnl-nav-item" href="#"><iconify-icon icon="solar:cart-3-bold-duotone" style="font-size:24px;margin-right:12px"></iconify-icon>Ecommerce</a>
+        <a class="mnl-nav-item" href="#"><iconify-icon icon="solar:chart-square-bold-duotone" style="font-size:24px;margin-right:12px"></iconify-icon>Analytics</a>
+        <div class="mnl-nav-subheader">Management</div>
+        <a class="mnl-nav-item" href="#"><iconify-icon icon="solar:user-rounded-bold-duotone" style="font-size:24px;margin-right:12px"></iconify-icon>User</a>
+        <a class="mnl-nav-item" href="#"><iconify-icon icon="solar:letter-bold-duotone" style="font-size:24px;margin-right:12px"></iconify-icon>Mail <span class="mnl-label mnl-label--error" style="margin-left:auto">+32</span></a>
+        <a class="mnl-nav-item" href="#" aria-current="page"><iconify-icon icon="solar:chat-round-dots-bold-duotone" style="font-size:24px;margin-right:12px"></iconify-icon>Chat</a>
+        <a class="mnl-nav-item" href="#"><iconify-icon icon="solar:calendar-bold-duotone" style="font-size:24px;margin-right:12px"></iconify-icon>Calendar</a>
+      </nav>
+    </aside>
+
+    <div class="mnl-main">
+      <header class="mnl-header">
+        <span class="mnl-subtitle2">Team 1</span><span class="mnl-label" style="height:22px">Free</span>
+        <span style="margin-left:auto"></span>
+        <button class="mnl-icon-btn" onclick="toggleTheme()" title="Tema"><iconify-icon icon="solar:moon-bold-duotone"></iconify-icon></button>
+        <button class="mnl-icon-btn"><iconify-icon icon="solar:bell-bing-bold-duotone"></iconify-icon></button>
+        <button class="mnl-icon-btn"><iconify-icon icon="solar:settings-bold-duotone"></iconify-icon></button>
+      </header>
+
+      <main class="mnl-content">
+        <h4 class="mnl-page-title">Chat</h4>
+
+        <section class="mnl-chat">
+          <!-- contatos -->
+          <div class="mnl-chat__nav">
+            <div class="mnl-chat__nav-top">
+              <span class="mnl-avatar"><span class="avatar-fallback" style="background:#7635dc">JF</span><span class="mnl-badge-dot mnl-badge-dot--online"></span></span>
+              <span>
+                <button class="mnl-icon-btn mnl-icon-btn--sm"><iconify-icon icon="eva:arrow-ios-back-fill"></iconify-icon></button>
+                <button class="mnl-icon-btn"><iconify-icon icon="mingcute:add-line"></iconify-icon></button>
+              </span>
+            </div>
+            <label class="mnl-field mnl-chat__search"><iconify-icon icon="eva:search-fill" style="color:var(--palette-text-disabled);margin-right:8px"></iconify-icon><input placeholder="Search contacts..." /></label>
+            <div class="mnl-chat__list">
+              <button class="mnl-chat__contact" aria-selected="true">
+                <span class="mnl-avatar"><span class="avatar-fallback" style="background:#078DEE">LO</span><span class="mnl-badge-dot mnl-badge-dot--online"></span></span>
+                <span style="min-width:0;flex:1"><div class="mnl-chat__contact-name">Lucian Obrien</div><div class="mnl-chat__contact-preview">You: The waves crashed against…</div></span>
+                <span style="align-self:flex-start" class="mnl-chat__contact-time">2 minutes</span>
+              </button>
+              <button class="mnl-chat__contact">
+                <span class="mnl-avatar"><span class="avatar-fallback" style="background:#FFAB00">DB</span><span class="mnl-badge-dot mnl-badge-dot--away"></span></span>
+                <span style="min-width:0;flex:1"><div class="mnl-chat__contact-name">Deja Brady</div><div class="mnl-chat__contact-preview">You: The scent of blooming…</div></span>
+                <span style="align-self:flex-start" class="mnl-chat__contact-time">an hour</span>
+              </button>
+              <button class="mnl-chat__contact">
+                <span class="mnl-avatar"><span class="avatar-fallback" style="background:#919EAB">HS</span><span class="mnl-badge-dot mnl-badge-dot--offline"></span></span>
+                <span style="min-width:0;flex:1"><div class="mnl-chat__contact-name">Harrison Stein</div><div class="mnl-chat__contact-preview">Sent a photo</div></span>
+                <span style="align-self:flex-start" class="mnl-chat__contact-time">2 hours</span>
+              </button>
+              <button class="mnl-chat__contact mnl-chat__contact--unread">
+                <span class="mnl-avatar"><span class="avatar-fallback" style="background:#FF5630">RC</span><span class="mnl-badge-dot mnl-badge-dot--busy"></span></span>
+                <span style="min-width:0;flex:1"><div class="mnl-chat__contact-name">Reece Chung</div><div class="mnl-chat__contact-preview">She gazed up at the night sky</div></span>
+                <span style="display:flex;flex-direction:column;align-items:flex-end;align-self:flex-start"><span class="mnl-chat__contact-time">10 minutes</span><span class="mnl-chat__unread-dot"></span></span>
+              </button>
+              <button class="mnl-chat__contact">
+                <span class="mnl-avatar-group"><span class="mnl-avatar"><span class="avatar-fallback" style="background:#00A76F;font-size:11px">CC</span></span><span class="mnl-avatar"><span class="avatar-fallback" style="background:#8E33FF;font-size:11px">MN</span></span></span>
+                <span style="min-width:0;flex:1"><div class="mnl-chat__contact-name">Cristopher, Melanie</div><div class="mnl-chat__contact-preview">The delicate butterfly…</div></span>
+                <span style="align-self:flex-start" class="mnl-chat__contact-time">5 minutes</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- sala -->
+          <div class="mnl-chat__room">
+            <div class="mnl-chat__header">
+              <span class="mnl-avatar mnl-avatar--40"><span class="avatar-fallback" style="background:#078DEE">LO</span><span class="mnl-badge-dot mnl-badge-dot--online"></span></span>
+              <span><div class="mnl-chat__header-name">Lucian Obrien</div><div class="mnl-chat__header-status">online</div></span>
+              <span class="mnl-chat__header-actions">
+                <button class="mnl-icon-btn"><iconify-icon icon="solar:phone-bold"></iconify-icon></button>
+                <button class="mnl-icon-btn"><iconify-icon icon="solar:videocamera-record-bold"></iconify-icon></button>
+                <button class="mnl-icon-btn" onclick="document.querySelector('.mnl-chat__details').toggleAttribute('hidden')"><iconify-icon icon="ri:layout-right-2-fill"></iconify-icon></button>
+                <button class="mnl-icon-btn"><iconify-icon icon="eva:more-vertical-fill"></iconify-icon></button>
+              </span>
+            </div>
+            <div class="mnl-chat__messages">
+              <div style="height:24px"></div>
+              <div class="mnl-msg mnl-msg--in">
+                <span class="mnl-avatar mnl-msg__avatar"><span class="avatar-fallback" style="background:#078DEE;font-size:12px">LO</span></span>
+                <div class="mnl-msg__body">
+                  <div class="mnl-msg__meta">Lucian, 5 hours</div>
+                  <div class="mnl-msg__bubble">She eagerly opened the gift, her eyes sparkling with excitement.</div>
+                  <div class="mnl-msg__actions"><button><iconify-icon icon="solar:reply-bold"></iconify-icon></button><button><iconify-icon icon="eva:smiling-face-fill"></iconify-icon></button><button><iconify-icon icon="solar:trash-bin-trash-bold"></iconify-icon></button></div>
+                </div>
+              </div>
+              <div class="mnl-msg mnl-msg--out">
+                <div class="mnl-msg__body">
+                  <div class="mnl-msg__meta">4 minutes</div>
+                  <div class="mnl-msg__bubble">The concert was a mesmerizing experience, with the music filling the venue and the crowd cheering in delight.</div>
+                  <div class="mnl-msg__actions" style="opacity:1"><button><iconify-icon icon="solar:reply-bold"></iconify-icon></button><button><iconify-icon icon="eva:smiling-face-fill"></iconify-icon></button><button><iconify-icon icon="solar:trash-bin-trash-bold"></iconify-icon></button></div>
+                </div>
+              </div>
+              <div class="mnl-msg mnl-msg--out">
+                <div class="mnl-msg__body">
+                  <div class="mnl-msg__meta">3 minutes</div>
+                  <div class="mnl-msg__bubble">The waves crashed against the shore, creating a soothing symphony of sound.</div>
+                </div>
+              </div>
+            </div>
+            <div class="mnl-chat__composer">
+              <button class="mnl-icon-btn"><iconify-icon icon="eva:smiling-face-fill"></iconify-icon></button>
+              <input placeholder="Type a message" />
+              <button class="mnl-icon-btn"><iconify-icon icon="solar:gallery-add-bold"></iconify-icon></button>
+              <button class="mnl-icon-btn"><iconify-icon icon="eva:attach-2-fill"></iconify-icon></button>
+              <button class="mnl-icon-btn"><iconify-icon icon="solar:microphone-bold"></iconify-icon></button>
+            </div>
+          </div>
+
+          <!-- detalhes -->
+          <aside class="mnl-chat__details">
+            <div class="mnl-chat__profile">
+              <span class="mnl-avatar mnl-avatar--96"><span class="avatar-fallback" style="background:#078DEE;font-size:28px">LO</span></span>
+              <div class="mnl-chat__profile-name">Lucian Obrien</div>
+              <div class="mnl-chat__profile-role">CTO</div>
+            </div>
+            <button class="mnl-chat__section-toggle">Information <iconify-icon icon="eva:arrow-ios-downward-fill"></iconify-icon></button>
+            <div class="mnl-chat__section" style="padding:12px 0">
+              <div class="mnl-chat__info-row"><iconify-icon icon="mingcute:location-fill"></iconify-icon>1147 Rohan Drive Suite 819 - Burlington, VT / 82021</div>
+              <div class="mnl-chat__info-row"><iconify-icon icon="solar:phone-bold"></iconify-icon>+1 416-555-0198</div>
+              <div class="mnl-chat__info-row"><iconify-icon icon="fluent:mail-24-filled"></iconify-icon>lucian@example.com</div>
+            </div>
+            <button class="mnl-chat__section-toggle">Attachments (2) <iconify-icon icon="eva:arrow-ios-downward-fill"></iconify-icon></button>
+            <div class="mnl-chat__section" style="padding:12px 20px;display:grid;gap:16px">
+              <div style="display:flex;gap:12px;align-items:center"><span class="mnl-file-thumb"><iconify-icon icon="solar:gallery-bold-duotone" style="color:var(--palette-info-main)"></iconify-icon></span><span><div class="mnl-body2">cover-2.jpg</div><div class="mnl-caption">30 Nov 2026 1:18 pm</div></span></div>
+              <div style="display:flex;gap:12px;align-items:center"><span class="mnl-file-thumb"><iconify-icon icon="solar:music-note-bold-duotone" style="color:var(--palette-secondary-main)"></iconify-icon></span><span><div class="mnl-body2">design-suriname.mp3</div><div class="mnl-caption">29 Nov 2026 12:18 pm</div></span></div>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    function toggleTheme() {
+      const h = document.documentElement;
+      h.dataset.colorScheme = h.dataset.colorScheme === 'dark' ? 'light' : 'dark';
+    }
+  </script>
+</body>
+</html>

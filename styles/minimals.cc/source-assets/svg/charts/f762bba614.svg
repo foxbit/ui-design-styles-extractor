@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="apexcharts-svg" xmlns:data="ApexChartsNS" transform="translate(0, 0)" width="285" height="120" role="application" aria-label="line chart with 1 data series: series-1" tabindex="0"><foreignObject x="0" y="0" width="285" height="120"><style type="text/css">.apexcharts-flip-y {
+  transform: scaleY(-1) translateY(-100%);
+  transform-origin: top;
+  transform-box: fill-box;
+}
+.apexcharts-flip-x {
+  transform: scaleX(-1);
+  transform-origin: center;
+  transform-box: fill-box;
+}
+.apexcharts-legend {
+  display: flex;
+  overflow: auto;
+  padding: 0 10px;
+}
+.apexcharts-legend.apexcharts-legend-group-horizontal {
+  flex-direction: column;
+}
+.apexcharts-legend-group {
+  display: flex;
+}
+.apexcharts-legend-group-vertical {
+  flex-direction: column-reverse;
+}
+.apexcharts-legend.apx-legend-position-bottom, .apexcharts-legend.apx-legend-position-top {
+  flex-wrap: wrap
+}
+.apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+  flex-direction: column;
+  bottom: 0;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-left, .apexcharts-legend.apx-legend-position-top.apexcharts-align-left, .apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-center, .apexcharts-legend.apx-legend-position-top.apexcharts-align-center {
+  justify-content: center;
+  align-items: center;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-right, .apexcharts-legend.apx-legend-position-top.apexcharts-align-right {
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.apexcharts-legend-series {
+  cursor: pointer;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+}
+.apexcharts-legend-text {
+  position: relative;
+  font-size: 14px;
+}
+.apexcharts-legend-text *, .apexcharts-legend-marker * {
+  pointer-events: none;
+}
+.apexcharts-legend-marker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-right: 1px;
+}
+
+.apexcharts-legend-series.apexcharts-no-click {
+  cursor: auto;
+}
+.apexcharts-legend .apexcharts-hidden-zero-series, .apexcharts-legend .apexcharts-hidden-null-series {
+  display: none !important;
+}
+.apexcharts-inactive-legend {
+  opacity: 0.45;
+} </style></foreignObject><g class="apexcharts-inner apexcharts-graphical" transform="translate(6, 6)"><defs><clipPath id="gridRectMasklyuk0zl4"><rect x="-3.5" y="-3.5" width="280" height="115" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectBarMasklyuk0zl4"><rect x="-3.5" y="-3.5" width="280" height="115" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectMarkerMasklyuk0zl4"><rect x="-3.5" y="0" width="280" height="108" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="forecastMasklyuk0zl4"></clipPath><clipPath id="nonForecastMasklyuk0zl4"></clipPath></defs><line x1="0" y1="0" x2="0" y2="108" stroke="#b6b6b6" stroke-dasharray="3" stroke-linecap="butt" class="apexcharts-xcrosshairs" x="0" y="0" width="1" height="108" fill="#B1B9C4" filter="none" fill-opacity="0.9" stroke-width="1"></line><g class="apexcharts-grid"><g class="apexcharts-gridlines-horizontal" style="display: none;"><line x1="0" y1="0" x2="273" y2="0" stroke="var(--palette-divider)" stroke-dasharray="3" stroke-linecap="butt" class="apexcharts-gridline"></line><line x1="0" y1="21.6" x2="273" y2="21.6" stroke="var(--palette-divider)" stroke-dasharray="3" stroke-linecap="butt" class="apexcharts-gridline"></line><line x1="0" y1="43.2" x2="273" y2="43.2" stroke="var(--palette-divider)" stroke-dasharray="3" stroke-linecap="butt" class="apexcharts-gridline"></line><line x1="0" y1="64.80000000000001" x2="273" y2="64.80000000000001" stroke="var(--palette-divider)" stroke-dasharray="3" stroke-linecap="butt" class="apexcharts-gridline"></line><line x1="0" y1="86.4" x2="273" y2="86.4" stroke="var(--palette-divider)" stroke-dasharray="3" stroke-linecap="butt" class="apexcharts-gridline"></line><line x1="0" y1="108" x2="273" y2="108" stroke="var(--palette-divider)" stroke-dasharray="3" stroke-linecap="butt" class="apexcharts-gridline"></line></g><g class="apexcharts-gridlines-vertical" style="display: none;"></g><line x1="0" y1="108" x2="273" y2="108" stroke="transparent" stroke-dasharray="0" stroke-linecap="butt"></line><line x1="0" y1="1" x2="0" y2="108" stroke="transparent" stroke-dasharray="0" stroke-linecap="butt"></line></g><g class="apexcharts-grid-borders" style="display: none;"></g><g class="apexcharts-line-series apexcharts-plot-series"><g class="apexcharts-series" zIndex="0" seriesName="series-1" data:longestSeries="true" rel="1" data:realIndex="0"><path d="M 0 103.68C 11.94375 103.68 22.18125 90.288 34.125 90.288C 46.06875 90.288 56.30625 73.44 68.25 73.44C 80.19375 73.44 90.43125 64.80000000000001 102.375 64.80000000000001C 114.31875 64.80000000000001 124.55625 82.08 136.5 82.08C 148.44375 82.08 158.68125 56.160000000000004 170.625 56.160000000000004C 182.56875 56.160000000000004 192.80625 78.19200000000001 204.75 78.19200000000001C 216.69375 78.19200000000001 226.93125 68.688 238.875 68.688C 250.81875 68.688 261.05625 38.879999999999995 273 38.879999999999995" fill="none" fill-opacity="1" stroke="rgba(200, 250, 214, 0.64)" stroke-opacity="1" stroke-linecap="round" stroke-width="3" stroke-dasharray="0" class="apexcharts-line" index="0" clip-path="url(#gridRectMasklyuk0zl4)" pathTo="M 0 103.68C 11.94375 103.68 22.18125 90.288 34.125 90.288C 46.06875 90.288 56.30625 73.44 68.25 73.44C 80.19375 73.44 90.43125 64.80000000000001 102.375 64.80000000000001C 114.31875 64.80000000000001 124.55625 82.08 136.5 82.08C 148.44375 82.08 158.68125 56.160000000000004 170.625 56.160000000000004C 182.56875 56.160000000000004 192.80625 78.19200000000001 204.75 78.19200000000001C 216.69375 78.19200000000001 226.93125 68.688 238.875 68.688C 250.81875 68.688 261.05625 38.879999999999995 273 38.879999999999995" pathFrom="M 0 108 L 0 108 L 34.125 108 L 68.25 108 L 102.375 108 L 136.5 108 L 170.625 108 L 204.75 108 L 238.875 108 L 273 108" fill-rule="evenodd"></path><g class="apexcharts-series-markers-wrap apexcharts-hidden-element-shown" data:realIndex="0"><g class="apexcharts-series-markers"><path d="M 0, 0 
+           m -0, 0 
+           a 0,0 0 1,0 0,0 
+           a 0,0 0 1,0 -0,0" fill="rgba(200, 250, 214, 0.64)" fill-opacity="1" stroke="var(--palette-primary-darker)" stroke-opacity="0.9" stroke-linecap="round" stroke-width="2" stroke-dasharray="0" cx="0" cy="0" shape="circle" class="apexcharts-marker woa9948zwg no-pointer-events" default-marker-size="0"></path></g></g></g><g class="apexcharts-datalabels" data:realIndex="0"></g></g><line x1="0" y1="0" x2="273" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="1" stroke-linecap="butt" class="apexcharts-ycrosshairs"></line><line x1="0" y1="0" x2="273" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="0" stroke-linecap="butt" class="apexcharts-ycrosshairs-hidden"></line><g class="apexcharts-xaxis" transform="translate(0, 0)"><g class="apexcharts-xaxis-texts-g" transform="translate(0, -4)"></g></g><g class="apexcharts-yaxis-annotations"></g><g class="apexcharts-xaxis-annotations"></g><g class="apexcharts-point-annotations"></g></g><rect x="0" y="0" width="0" height="0" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fefefe"></rect><g class="apexcharts-yaxis" rel="0" transform="translate(-18, 0)"></g><title>line chart with 1 data series: series-1</title></svg>

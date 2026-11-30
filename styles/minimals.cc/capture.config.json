@@ -1,0 +1,710 @@
+{
+  "id": "minimals.cc",
+  "siteName": "Minimal UI (MUI Store — Minimal Dashboard v7.7)",
+  "baseUrl": "https://minimals.cc",
+  "outDir": "capture-output",
+  "assetsDir": "source-assets",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "waitMs": 2500,
+  "screenshot": {
+    "type": "jpeg",
+    "quality": 80,
+    "fullPage": [
+      "light"
+    ]
+  },
+  "auth": {
+    "type": "prefilled-form",
+    "url": "/auth/amplify/sign-in?returnTo=%2Fdashboard",
+    "waitFilled": "input[name=email], input[name=password]",
+    "submit": "button[type=submit]",
+    "successUrl": "/dashboard"
+  },
+  "themes": [
+    {
+      "name": "light",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "mode": "light"
+          }
+        },
+        "theme-mode": "light"
+      }
+    },
+    {
+      "name": "dark",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "mode": "dark"
+          }
+        },
+        "theme-mode": "dark"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "name": "dashboard-app",
+      "path": "/dashboard"
+    },
+    {
+      "name": "dashboard-ecommerce",
+      "path": "/dashboard/ecommerce"
+    },
+    {
+      "name": "dashboard-analytics",
+      "path": "/dashboard/analytics"
+    },
+    {
+      "name": "dashboard-banking",
+      "path": "/dashboard/banking"
+    },
+    {
+      "name": "dashboard-booking",
+      "path": "/dashboard/booking"
+    },
+    {
+      "name": "dashboard-file",
+      "path": "/dashboard/file"
+    },
+    {
+      "name": "dashboard-course",
+      "path": "/dashboard/course"
+    },
+    {
+      "name": "user-profile",
+      "path": "/dashboard/user"
+    },
+    {
+      "name": "user-cards",
+      "path": "/dashboard/user/cards"
+    },
+    {
+      "name": "user-list",
+      "path": "/dashboard/user/list"
+    },
+    {
+      "name": "user-create",
+      "path": "/dashboard/user/new"
+    },
+    {
+      "name": "user-account",
+      "path": "/dashboard/user/account"
+    },
+    {
+      "name": "product-list",
+      "path": "/dashboard/product"
+    },
+    {
+      "name": "product-details",
+      "path": "/dashboard/product/e99f09a7-dd88-49d5-b1c8-1daf80c2d7b2"
+    },
+    {
+      "name": "product-create",
+      "path": "/dashboard/product/new"
+    },
+    {
+      "name": "order-list",
+      "path": "/dashboard/order"
+    },
+    {
+      "name": "order-details",
+      "path": "/dashboard/order/e99f09a7-dd88-49d5-b1c8-1daf80c2d7b2"
+    },
+    {
+      "name": "invoice-list",
+      "path": "/dashboard/invoice"
+    },
+    {
+      "name": "invoice-details",
+      "path": "/dashboard/invoice/e99f09a7-dd88-49d5-b1c8-1daf80c2d7b2"
+    },
+    {
+      "name": "invoice-create",
+      "path": "/dashboard/invoice/new"
+    },
+    {
+      "name": "blog-list",
+      "path": "/dashboard/post"
+    },
+    {
+      "name": "blog-details",
+      "path": "/dashboard/post/climate-change-and-its-effects-on-global-food-security"
+    },
+    {
+      "name": "blog-create",
+      "path": "/dashboard/post/new"
+    },
+    {
+      "name": "job-list",
+      "path": "/dashboard/job"
+    },
+    {
+      "name": "job-details",
+      "path": "/dashboard/job/e99f09a7-dd88-49d5-b1c8-1daf80c2d7b2"
+    },
+    {
+      "name": "job-create",
+      "path": "/dashboard/job/new"
+    },
+    {
+      "name": "tour-list",
+      "path": "/dashboard/tour"
+    },
+    {
+      "name": "tour-details",
+      "path": "/dashboard/tour/e99f09a7-dd88-49d5-b1c8-1daf80c2d7b2"
+    },
+    {
+      "name": "tour-create",
+      "path": "/dashboard/tour/new"
+    },
+    {
+      "name": "file-manager",
+      "path": "/dashboard/file-manager"
+    },
+    {
+      "name": "mail",
+      "path": "/dashboard/mail",
+      "fullPage": false
+    },
+    {
+      "name": "chat",
+      "path": "/dashboard/chat",
+      "fullPage": false
+    },
+    {
+      "name": "calendar",
+      "path": "/dashboard/calendar"
+    },
+    {
+      "name": "kanban",
+      "path": "/dashboard/kanban",
+      "fullPage": false
+    },
+    {
+      "name": "permission",
+      "path": "/dashboard/permission"
+    },
+    {
+      "name": "blank",
+      "path": "/dashboard/blank"
+    },
+    {
+      "name": "auth-sign-in-split",
+      "path": "/auth-demo/split/sign-in"
+    },
+    {
+      "name": "auth-sign-up-split",
+      "path": "/auth-demo/split/sign-up"
+    },
+    {
+      "name": "auth-sign-in-centered",
+      "path": "/auth-demo/centered/sign-in"
+    },
+    {
+      "name": "auth-verify-centered",
+      "path": "/auth-demo/centered/verify"
+    },
+    {
+      "name": "error-404",
+      "path": "/error/404"
+    },
+    {
+      "name": "error-500",
+      "path": "/error/500"
+    },
+    {
+      "name": "foundation-colors",
+      "path": "/components/foundation/colors"
+    },
+    {
+      "name": "foundation-typography",
+      "path": "/components/foundation/typography"
+    },
+    {
+      "name": "foundation-shadows",
+      "path": "/components/foundation/shadows"
+    },
+    {
+      "name": "foundation-icons",
+      "path": "/components/foundation/icons"
+    },
+    {
+      "name": "mui-buttons",
+      "path": "/components/mui/buttons"
+    },
+    {
+      "name": "mui-chip",
+      "path": "/components/mui/chip"
+    },
+    {
+      "name": "mui-text-field",
+      "path": "/components/mui/text-field"
+    },
+    {
+      "name": "mui-table",
+      "path": "/components/mui/table"
+    },
+    {
+      "name": "mui-tabs",
+      "path": "/components/mui/tabs"
+    },
+    {
+      "name": "mui-alert",
+      "path": "/components/mui/alert"
+    },
+    {
+      "name": "mui-avatar",
+      "path": "/components/mui/avatar"
+    },
+    {
+      "name": "mui-badge",
+      "path": "/components/mui/badge"
+    },
+    {
+      "name": "mui-dialog",
+      "path": "/components/mui/dialog"
+    },
+    {
+      "name": "mui-menu",
+      "path": "/components/mui/menu"
+    },
+    {
+      "name": "mui-pagination",
+      "path": "/components/mui/pagination"
+    },
+    {
+      "name": "mui-progress",
+      "path": "/components/mui/progress"
+    },
+    {
+      "name": "mui-switch",
+      "path": "/components/mui/switch"
+    },
+    {
+      "name": "mui-checkbox",
+      "path": "/components/mui/checkbox"
+    },
+    {
+      "name": "mui-radio-button",
+      "path": "/components/mui/radio-button"
+    },
+    {
+      "name": "mui-slider",
+      "path": "/components/mui/slider"
+    },
+    {
+      "name": "mui-stepper",
+      "path": "/components/mui/stepper"
+    },
+    {
+      "name": "mui-accordion",
+      "path": "/components/mui/accordion"
+    },
+    {
+      "name": "mui-autocomplete",
+      "path": "/components/mui/autocomplete"
+    },
+    {
+      "name": "mui-breadcrumbs",
+      "path": "/components/mui/breadcrumbs"
+    },
+    {
+      "name": "mui-list",
+      "path": "/components/mui/list"
+    },
+    {
+      "name": "mui-popover",
+      "path": "/components/mui/popover"
+    },
+    {
+      "name": "mui-rating",
+      "path": "/components/mui/rating"
+    },
+    {
+      "name": "mui-drawer",
+      "path": "/components/mui/drawer"
+    }
+  ],
+  "classPrefixes": [
+    "Mui",
+    "minimal__",
+    "iconify",
+    "apexcharts-"
+  ],
+  "probes": {
+    "extra": [
+      ".minimal__layout__header",
+      ".minimal__layout__nav__root",
+      ".minimal__layout__main",
+      ".minimal__nav__subheader",
+      ".minimal__nav__item__root",
+      ".minimal__nav__item__icon",
+      ".minimal__nav__item__title",
+      ".minimal__nav__item__caption",
+      ".minimal__label__root",
+      ".minimal__chart__legends__item__dot",
+      ".minimal__chart__legends__item__label",
+      ".minimal__carousel__dot__item",
+      ".minimal__image__overlay",
+      ".minimal__border__animation__moving__shape",
+      ".apexcharts-text",
+      ".apexcharts-gridline",
+      ".apexcharts-tooltip",
+      ".apexcharts-xaxis-label",
+      ".apexcharts-legend-text",
+      ".MuiDataGrid-root",
+      ".MuiDataGrid-columnHeader",
+      ".MuiDataGrid-cell",
+      ".fc-toolbar-title",
+      ".fc-event",
+      ".simplebar-scrollbar"
+    ]
+  },
+  "iconPrefixes": [
+    "solar",
+    "eva",
+    "carbon",
+    "mingcute",
+    "ic",
+    "mdi",
+    "custom",
+    "fluent",
+    "material-symbols",
+    "ph",
+    "tabler",
+    "lucide",
+    "ri",
+    "iconamoon",
+    "flagpack",
+    "logos",
+    "eos-icons",
+    "line-md",
+    "majesticons",
+    "ant-design",
+    "fa6-solid",
+    "fa6-brands",
+    "fa-solid",
+    "simple-icons",
+    "uil",
+    "bx",
+    "bxs",
+    "bi",
+    "hugeicons",
+    "heroicons",
+    "octicon",
+    "mynaui",
+    "icon-park-outline",
+    "tdesign",
+    "akar-icons",
+    "ion",
+    "socials",
+    "twemoji",
+    "fluent-emoji",
+    "skill-icons",
+    "vscode-icons",
+    "circle-flags",
+    "svg-spinners",
+    "mage",
+    "f7",
+    "typcn",
+    "gridicons",
+    "ep",
+    "zondicons"
+  ],
+  "iconMaxSize": 40,
+  "variants": [
+    {
+      "name": "primary-default",
+      "route": "/dashboard",
+      "description": "Preset de cor primária \"default\"",
+      "recordVars": [
+        "--palette-primary-lighter",
+        "--palette-primary-light",
+        "--palette-primary-main",
+        "--palette-primary-dark",
+        "--palette-primary-darker",
+        "--palette-primary-contrastText"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "primaryColor": "default"
+          }
+        }
+      }
+    },
+    {
+      "name": "primary-preset1",
+      "route": "/dashboard",
+      "description": "Preset de cor primária \"preset1\"",
+      "recordVars": [
+        "--palette-primary-lighter",
+        "--palette-primary-light",
+        "--palette-primary-main",
+        "--palette-primary-dark",
+        "--palette-primary-darker",
+        "--palette-primary-contrastText"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "primaryColor": "preset1"
+          }
+        }
+      }
+    },
+    {
+      "name": "primary-preset2",
+      "route": "/dashboard",
+      "description": "Preset de cor primária \"preset2\"",
+      "recordVars": [
+        "--palette-primary-lighter",
+        "--palette-primary-light",
+        "--palette-primary-main",
+        "--palette-primary-dark",
+        "--palette-primary-darker",
+        "--palette-primary-contrastText"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "primaryColor": "preset2"
+          }
+        }
+      }
+    },
+    {
+      "name": "primary-preset3",
+      "route": "/dashboard",
+      "description": "Preset de cor primária \"preset3\"",
+      "recordVars": [
+        "--palette-primary-lighter",
+        "--palette-primary-light",
+        "--palette-primary-main",
+        "--palette-primary-dark",
+        "--palette-primary-darker",
+        "--palette-primary-contrastText"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "primaryColor": "preset3"
+          }
+        }
+      }
+    },
+    {
+      "name": "primary-preset4",
+      "route": "/dashboard",
+      "description": "Preset de cor primária \"preset4\"",
+      "recordVars": [
+        "--palette-primary-lighter",
+        "--palette-primary-light",
+        "--palette-primary-main",
+        "--palette-primary-dark",
+        "--palette-primary-darker",
+        "--palette-primary-contrastText"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "primaryColor": "preset4"
+          }
+        }
+      }
+    },
+    {
+      "name": "primary-preset5",
+      "route": "/dashboard",
+      "description": "Preset de cor primária \"preset5\"",
+      "recordVars": [
+        "--palette-primary-lighter",
+        "--palette-primary-light",
+        "--palette-primary-main",
+        "--palette-primary-dark",
+        "--palette-primary-darker",
+        "--palette-primary-contrastText"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "primaryColor": "preset5"
+          }
+        }
+      }
+    },
+    {
+      "name": "contrast-high",
+      "route": "/dashboard",
+      "description": "Contraste alto (background default = paper/grey)",
+      "recordVars": [
+        "--palette-background-default",
+        "--palette-background-paper",
+        "--palette-background-neutral",
+        "--palette-text-primary",
+        "--palette-text-secondary"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "contrast": "high"
+          }
+        }
+      }
+    },
+    {
+      "name": "nav-apparent",
+      "route": "/dashboard",
+      "description": "Sidebar \"apparent\" (cor sólida escura)",
+      "recordVars": [
+        "--palette-background-default",
+        "--palette-background-paper",
+        "--palette-background-neutral",
+        "--palette-text-primary",
+        "--palette-text-secondary"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "navColor": "apparent"
+          }
+        }
+      }
+    },
+    {
+      "name": "nav-apparent-dark",
+      "route": "/dashboard",
+      "description": "Sidebar apparent no dark",
+      "recordVars": [
+        "--palette-background-default",
+        "--palette-background-paper",
+        "--palette-background-neutral",
+        "--palette-text-primary",
+        "--palette-text-secondary"
+      ],
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "navColor": "apparent",
+            "mode": "dark"
+          }
+        },
+        "theme-mode": "dark"
+      }
+    },
+    {
+      "name": "nav-horizontal",
+      "route": "/dashboard",
+      "description": "Layout com navegação horizontal",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "navLayout": "horizontal"
+          }
+        }
+      }
+    },
+    {
+      "name": "nav-mini",
+      "route": "/dashboard",
+      "description": "Sidebar mini (só ícones)",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "navLayout": "mini"
+          }
+        }
+      }
+    },
+    {
+      "name": "layout-wide",
+      "route": "/dashboard",
+      "description": "compactLayout=false (container largo)",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "compactLayout": false
+          }
+        }
+      }
+    },
+    {
+      "name": "font-inter",
+      "route": "/dashboard",
+      "description": "Fonte Inter",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "fontFamily": "Inter Variable"
+          }
+        }
+      }
+    },
+    {
+      "name": "rtl",
+      "route": "/dashboard",
+      "description": "Direção RTL",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "direction": "rtl"
+          }
+        }
+      }
+    },
+    {
+      "name": "drawer-settings",
+      "route": "/dashboard",
+      "description": "Drawer de configurações aberto",
+      "click": "button[aria-label=\"Settings button\"]",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {}
+        }
+      }
+    },
+    {
+      "name": "drawer-notifications",
+      "route": "/dashboard",
+      "description": "Drawer de notificações aberto",
+      "click": "button[aria-label=\"Notifications button\"]",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {}
+        }
+      }
+    },
+    {
+      "name": "popover-account",
+      "route": "/dashboard",
+      "description": "Drawer/popover da conta",
+      "click": "button[aria-label=\"Account button\"]",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {}
+        }
+      }
+    },
+    {
+      "name": "drawer-settings-dark",
+      "route": "/dashboard",
+      "description": "Drawer de configurações (dark)",
+      "click": "button[aria-label=\"Settings button\"]",
+      "localStorage": {
+        "app-settings": {
+          "__merge": {
+            "mode": "dark"
+          }
+        },
+        "theme-mode": "dark"
+      }
+    }
+  ]
+}

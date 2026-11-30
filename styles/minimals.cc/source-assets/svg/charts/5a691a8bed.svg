@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="apexcharts-svg" xmlns:data="ApexChartsNS" transform="translate(0, 0)" width="240" height="240" role="application" aria-label="pie chart with 4 data series" tabindex="0"><foreignObject x="0" y="0" width="240" height="241"><style type="text/css">.apexcharts-flip-y {
+  transform: scaleY(-1) translateY(-100%);
+  transform-origin: top;
+  transform-box: fill-box;
+}
+.apexcharts-flip-x {
+  transform: scaleX(-1);
+  transform-origin: center;
+  transform-box: fill-box;
+}
+.apexcharts-legend {
+  display: flex;
+  overflow: auto;
+  padding: 0 10px;
+}
+.apexcharts-legend.apexcharts-legend-group-horizontal {
+  flex-direction: column;
+}
+.apexcharts-legend-group {
+  display: flex;
+}
+.apexcharts-legend-group-vertical {
+  flex-direction: column-reverse;
+}
+.apexcharts-legend.apx-legend-position-bottom, .apexcharts-legend.apx-legend-position-top {
+  flex-wrap: wrap
+}
+.apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+  flex-direction: column;
+  bottom: 0;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-left, .apexcharts-legend.apx-legend-position-top.apexcharts-align-left, .apexcharts-legend.apx-legend-position-right, .apexcharts-legend.apx-legend-position-left {
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-center, .apexcharts-legend.apx-legend-position-top.apexcharts-align-center {
+  justify-content: center;
+  align-items: center;
+}
+.apexcharts-legend.apx-legend-position-bottom.apexcharts-align-right, .apexcharts-legend.apx-legend-position-top.apexcharts-align-right {
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.apexcharts-legend-series {
+  cursor: pointer;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+}
+.apexcharts-legend-text {
+  position: relative;
+  font-size: 14px;
+}
+.apexcharts-legend-text *, .apexcharts-legend-marker * {
+  pointer-events: none;
+}
+.apexcharts-legend-marker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-right: 1px;
+}
+
+.apexcharts-legend-series.apexcharts-no-click {
+  cursor: auto;
+}
+.apexcharts-legend .apexcharts-hidden-zero-series, .apexcharts-legend .apexcharts-hidden-null-series {
+  display: none !important;
+}
+.apexcharts-inactive-legend {
+  opacity: 0.45;
+} </style></foreignObject><title>pie chart with 4 data series</title><g class="apexcharts-inner apexcharts-graphical" transform="translate(0, 0)"><defs><clipPath id="gridRectMask8hl6johq"><rect x="-2" y="-2" width="244" height="244" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectBarMask8hl6johq"><rect x="-2" y="-2" width="244" height="244" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="gridRectMarkerMask8hl6johq"><rect x="-2" y="0" width="244" height="240" rx="0" ry="0" opacity="1" stroke-width="0" stroke="none" stroke-dasharray="0" fill="#fff"></rect></clipPath><clipPath id="forecastMask8hl6johq"></clipPath><clipPath id="nonForecastMask8hl6johq"></clipPath></defs><g class="apexcharts-pie"><g transform="translate(2.4000000000000057, 2.4000000000000057) scale(0.98)"><g class="apexcharts-slices"><g class="apexcharts-series apexcharts-pie-series" seriesName="America" rel="1" data:realIndex="0"><path fill="rgba(0,167,111,1)" fill-opacity="1" stroke="#fff" stroke-opacity="1" stroke-linecap="round" stroke-width="0" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-pie-slice-0" index="0" j="0" data:angle="157.5" data:startAngle="0" data:strokeWidth="0" data:value="3500" data:cx="177.41182129189642" data:cy="108.58007871125103" data:pathOrig="M 120.00000000000001 2.9268292682926784 A 117.07317073170732 117.07317073170732 0 0 1 164.80196281347395 228.16150624522382 L 120 120 C 120 120 120 120 120 120 L 120.00000000000001 2.9268292682926784 " d="M 120.00000000000001 2.9268292682926784 A 117.07317073170732 117.07317073170732 0 0 1 164.80196281347395 228.16150624522382 L 120 120 C 120 120 120 120 120 120 L 120.00000000000001 2.9268292682926784 "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="Asia" rel="2" data:realIndex="1"><path fill="rgba(255,214,102,1)" fill-opacity="1" stroke="#fff" stroke-opacity="1" stroke-linecap="round" stroke-width="0" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-pie-slice-1" index="0" j="1" data:angle="112.5" data:startAngle="157.5" data:strokeWidth="0" data:value="2500" data:cx="87.47881562812084" data:cy="168.6713919396612" data:pathOrig="M 164.80196281347395 228.16150624522382 A 117.07317073170732 117.07317073170732 0 0 1 2.9268292682926784 120.00000000000001 L 120 120 C 120 120 120 120 120 120 L 164.80196281347395 228.16150624522382 " d="M 164.80196281347395 228.16150624522382 A 117.07317073170732 117.07317073170732 0 0 1 2.9268292682926784 120.00000000000001 L 120 120 C 120 120 120 120 120 120 L 164.80196281347395 228.16150624522382 "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="Europe" rel="3" data:realIndex="2"><path fill="rgba(0,108,156,1)" fill-opacity="1" stroke="#fff" stroke-opacity="1" stroke-linecap="round" stroke-width="0" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-pie-slice-2" index="0" j="2" data:angle="67.5" data:startAngle="270" data:strokeWidth="0" data:value="1500" data:cx="71.32860806033881" data:cy="87.47881562812084" data:pathOrig="M 2.9268292682926784 120.00000000000001 A 117.07317073170732 117.07317073170732 0 0 1 75.19803718652611 11.838493754776167 L 120 120 C 120 120 120 120 120 120 L 2.9268292682926784 120.00000000000001 " d="M 2.9268292682926784 120.00000000000001 A 117.07317073170732 117.07317073170732 0 0 1 75.19803718652611 11.838493754776167 L 120 120 C 120 120 120 120 120 120 L 2.9268292682926784 120.00000000000001 "></path></g><g class="apexcharts-series apexcharts-pie-series" seriesName="Africa" rel="4" data:realIndex="3"><path fill="rgba(255,86,48,1)" fill-opacity="1" stroke="#fff" stroke-opacity="1" stroke-linecap="round" stroke-width="0" stroke-dasharray="0" class="apexcharts-pie-area apexcharts-pie-slice-3" index="0" j="3" data:angle="22.5" data:startAngle="337.5" data:strokeWidth="0" data:value="500" data:cx="108.580078711251" data:cy="62.58817870810359" data:pathOrig="M 75.19803718652611 11.838493754776167 A 117.07317073170732 117.07317073170732 0 0 1 119.97956687715354 2.926831051419029 L 120 120 C 120 120 120 120 120 120 L 75.19803718652611 11.838493754776167 " d="M 75.19803718652611 11.838493754776167 A 117.07317073170732 117.07317073170732 0 0 1 119.97956687715354 2.926831051419029 L 120 120 C 120 120 120 120 120 120 L 75.19803718652611 11.838493754776167 "></path></g><g class="apexcharts-datalabels"><text x="211.85891406703428" y="101.72812593800165" text-anchor="middle" dominant-baseline="auto" font-size="12px" font-family="&quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="600" fill="#fff" class="apexcharts-text apexcharts-pie-label" style="font-family: &quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;">43.8%</text></g><g class="apexcharts-datalabels"><text x="67.96610500499335" y="197.87422710345788" text-anchor="middle" dominant-baseline="auto" font-size="12px" font-family="&quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="600" fill="#fff" class="apexcharts-text apexcharts-pie-label" style="font-family: &quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;">31.3%</text></g><g class="apexcharts-datalabels"><text x="42.1257728965421" y="67.96610500499335" text-anchor="middle" dominant-baseline="auto" font-size="12px" font-family="&quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="600" fill="#fff" class="apexcharts-text apexcharts-pie-label" style="font-family: &quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;">18.8%</text></g><g class="apexcharts-datalabels"><text x="101.72812593800161" y="28.14108593296575" text-anchor="middle" dominant-baseline="auto" font-size="12px" font-family="&quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="600" fill="#fff" class="apexcharts-text apexcharts-pie-label" style="font-family: &quot;Public Sans Variable&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;;">6.3%</text></g></g></g></g><line x1="0" y1="0" x2="240" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="1" stroke-linecap="butt" class="apexcharts-ycrosshairs"></line><line x1="0" y1="0" x2="240" y2="0" stroke="#b6b6b6" stroke-dasharray="0" stroke-width="0" stroke-linecap="butt" class="apexcharts-ycrosshairs-hidden"></line></g><g class="apexcharts-datalabels-group" transform="translate(2.4000000000000057, 2.4000000000000057) scale(0.98)"></g></svg>
